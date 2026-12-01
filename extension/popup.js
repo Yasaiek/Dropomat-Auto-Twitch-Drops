@@ -303,6 +303,13 @@ function render(s) {
   const banners = $('banners');
   banners.textContent = '';
   const banner = (text, bad) => banners.append(el('div', 'banner' + (bad ? ' bad' : ''), text));
+  { // Dropomat is retired: point to Loorek, its successor
+    const b = el('div', 'banner eol');
+    const ic = el('img'); ic.src = 'icons/loorek.png'; ic.alt = ''; ic.width = 34; ic.height = 34;
+    const tx = el('div', 'eol-tx'); tx.append(el('strong', '', t('eolT')), el('span', '', t('eolD')));
+    const go = el('a', 'btn primary eol-go', t('eolGo')); go.href = 'https://yasaiek.github.io/Loorek-Twitch-Kick-Points-Drops/'; go.target = '_blank'; go.rel = 'noopener';
+    b.append(ic, tx, go); banners.append(b);
+  }
   if (s.auth === 'nologin') banner(t('bLogin'), true);
   else if (s.auth === 'error') banner(t('bErrorBanner') + (s.authErr ? ' (' + s.authErr + ')' : ''));
   if (r.needClick) banner(t('bNeedClick'), true);

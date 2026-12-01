@@ -5,8 +5,12 @@
 <p align="center">
   <a href="https://github.com/Yasaiek/Dropomat-Auto-Twitch-Drops/releases/latest/download/dropomat.zip"><b>⬇ Download (ZIP)</b></a> &nbsp;·&nbsp;
   <a href="https://yasaiek.github.io/Dropomat-Auto-Twitch-Drops/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
-  <a href="../../issues/new/choose">Report a bug</a> &nbsp;·&nbsp; Version 1.2.6
+  <a href="../../issues/new/choose">Report a bug</a> &nbsp;·&nbsp; Version 1.3.0
 </p>
+> [!WARNING]
+> <img src="docs/img/loorek.png" width="40" align="left" alt="Loorek"> **Dropomat is no longer supported.** It won't get any more fixes. Its successor is Loorek – a desktop app that collects Twitch drops and channel points on Twitch and Kick in the background, without a browser.<br>
+> **[→ Get Loorek](https://yasaiek.github.io/Loorek-Twitch-Kick-Points-Drops/)** &nbsp;·&nbsp; [⬇ Loorek.exe](https://github.com/Yasaiek/Loorek-Twitch-Kick-Points-Drops/releases/latest/download/Loorek.exe)
+
 <p align="center"><img src="docs/img/hero.png" alt="Dropomat" width="860"></p>
 
 ## What it does

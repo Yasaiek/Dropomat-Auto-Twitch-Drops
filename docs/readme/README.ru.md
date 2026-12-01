@@ -5,8 +5,12 @@
 <p align="center">
   <a href="https://github.com/Yasaiek/Dropomat-Auto-Twitch-Drops/releases/latest/download/dropomat.zip"><b>⬇ Скачать (ZIP)</b></a> &nbsp;·&nbsp;
   <a href="https://yasaiek.github.io/Dropomat-Auto-Twitch-Drops/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
-  <a href="../../../../issues/new/choose">Сообщить об ошибке</a> &nbsp;·&nbsp; Версия 1.2.6
+  <a href="../../../../issues/new/choose">Сообщить об ошибке</a> &nbsp;·&nbsp; Версия 1.3.0
 </p>
+> [!WARNING]
+> <img src="../img/loorek.png" width="40" align="left" alt="Loorek"> **Dropomat больше не поддерживается.** Исправлений больше не будет. Его преемник – Loorek: программа для ПК, которая в фоне собирает дропы Twitch и баллы канала на Twitch и Kick без браузера.<br>
+> **[→ Скачать Loorek](https://yasaiek.github.io/Loorek-Twitch-Kick-Points-Drops/)** &nbsp;·&nbsp; [⬇ Loorek.exe](https://github.com/Yasaiek/Loorek-Twitch-Kick-Points-Drops/releases/latest/download/Loorek.exe)
+
 <p align="center"><img src="../img/hero.png" alt="Dropomat" width="860"></p>
 
 ## Что он делает

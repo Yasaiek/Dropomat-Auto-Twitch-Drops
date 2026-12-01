@@ -1,6 +1,7 @@
 // English, Polski, Deutsch, Français
 Object.assign(LOCALES, {
 en: {
+  eolT: 'Dropomat is no longer supported', eolD: 'It won\'t get any more fixes. Its successor is Loorek – a desktop app that collects Twitch drops and channel points on Twitch and Kick in the background, without a browser.', eolGo: 'Get Loorek',
   stWatching: 'Watching', stPending: 'Queued', stDone: 'Done', stClaim: 'To claim', stNodrops: 'No drops', stNostreams: 'No streams', stStuck: 'Stalled', stLimit: 'Time limit',
   bTrackedNew: 'New drops in tracked game: {game} – added to the queue.',
   bNeedClickLog: 'The browser blocks playback with sound – click once in the Dropomat window.',
@@ -66,6 +67,7 @@ en: {
   nSearchDrops: 'Looking for a stream with drops…', curDrop: 'Current drop'
 },
 pl: {
+  eolT: 'Dropomat nie jest już wspierany', eolD: 'Nie będzie już dostawał poprawek. Jego następcą jest Loorek – aplikacja na komputer, która w tle zbiera dropy z Twitcha oraz punkty kanału na Twitchu i Kicku, bez przeglądarki.', eolGo: 'Pobierz Loorka',
   stWatching: 'Ogląda', stPending: 'W kolejce', stDone: 'Ukończone', stClaim: 'Do odebrania', stNodrops: 'Brak dropów', stNostreams: 'Brak streamów', stStuck: 'Postęp stoi', stLimit: 'Limit czasu',
   bTrackedNew: 'Nowe dropy w śledzonej grze: {game} – dodano do kolejki.',
   bNeedClickLog: 'Przeglądarka blokuje odtwarzanie z dźwiękiem – kliknij raz w okno Dropomatu.',
@@ -131,6 +133,7 @@ pl: {
   nSearchDrops: 'Szukam streama z dropami…', curDrop: 'Aktualny drop'
 },
 de: {
+  eolT: 'Dropomat wird nicht mehr unterstützt', eolD: 'Es gibt keine Korrekturen mehr. Der Nachfolger ist Loorek – eine Desktop-App, die Twitch-Drops sowie Kanalpunkte auf Twitch und Kick im Hintergrund sammelt, ganz ohne Browser.', eolGo: 'Loorek holen',
   stWatching: 'Läuft', stPending: 'In der Warteschlange', stDone: 'Fertig', stClaim: 'Abholen', stNodrops: 'Keine Drops', stNostreams: 'Keine Streams', stStuck: 'Stockt', stLimit: 'Zeitlimit',
   bTrackedNew: 'Neue Drops im verfolgten Spiel: {game} – zur Warteschlange hinzugefügt.',
   bNeedClickLog: 'Der Browser blockiert die Wiedergabe mit Ton – klicke einmal ins Dropomat-Fenster.',
@@ -196,6 +199,7 @@ de: {
   nSearchDrops: 'Suche einen Stream mit Drops…', curDrop: 'Aktueller Drop'
 },
 fr: {
+  eolT: 'Dropomat n’est plus maintenu', eolD: 'Il ne recevra plus de correctifs. Son successeur est Loorek – une appli de bureau qui récupère en arrière-plan les drops Twitch et les points de chaîne sur Twitch et Kick, sans navigateur.', eolGo: 'Obtenir Loorek',
   stWatching: 'En cours', stPending: 'En file', stDone: 'Terminé', stClaim: 'À récupérer', stNodrops: 'Pas de drops', stNostreams: 'Pas de streams', stStuck: 'Bloqué', stLimit: 'Limite de temps',
   bTrackedNew: 'Nouveaux drops pour un jeu suivi : {game} – ajouté à la file.',
   bNeedClickLog: 'Le navigateur bloque la lecture avec le son – cliquez une fois dans la fenêtre Dropomat.',

@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.6
+## 1.3.0
 - The site counter now shows how many people are farming right now (Start pressed) instead of installs per day: while running, the extension adds +1 to an anonymous public counter every 10 minutes.
 
 ## 1.2.5

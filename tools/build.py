@@ -72,6 +72,10 @@ def readme(code, root):
   <a href="{SITE}"><b>🌐 Website</b></a> &nbsp;·&nbsp;
   <a href="{issues}">{s["report"]}</a> &nbsp;·&nbsp; {s["version"]} {version}
 </p>
+> [!WARNING]
+> <img src="{d}img/loorek.png" width="40" align="left" alt="Loorek"> **{s["eolT"]}.** {s["eolD"]}<br>
+> **[→ {s["eolGo"]}](https://yasaiek.github.io/Loorek-Twitch-Kick-Points-Drops/)** &nbsp;·&nbsp; [⬇ Loorek.exe](https://github.com/Yasaiek/Loorek-Twitch-Kick-Points-Drops/releases/latest/download/Loorek.exe)
+
 <p align="center"><img src="{d}img/hero.png" alt="Dropomat" width="860"></p>
 
 ## {s["featTitle"]}

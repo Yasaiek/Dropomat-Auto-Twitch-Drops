@@ -5,8 +5,12 @@
 <p align="center">
   <a href="https://github.com/Yasaiek/Dropomat-Auto-Twitch-Drops/releases/latest/download/dropomat.zip"><b>⬇ İndir (ZIP)</b></a> &nbsp;·&nbsp;
   <a href="https://yasaiek.github.io/Dropomat-Auto-Twitch-Drops/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
-  <a href="../../../../issues/new/choose">Hata bildir</a> &nbsp;·&nbsp; Sürüm 1.2.6
+  <a href="../../../../issues/new/choose">Hata bildir</a> &nbsp;·&nbsp; Sürüm 1.3.0
 </p>
+> [!WARNING]
+> <img src="../img/loorek.png" width="40" align="left" alt="Loorek"> **Dropomat artık desteklenmiyor.** Artık düzeltme almayacak. Yerine Loorek geldi: Twitch droplarını ve Twitch ile Kick’teki kanal puanlarını tarayıcı olmadan arka planda toplayan bir masaüstü uygulaması.<br>
+> **[→ Loorek’i indir](https://yasaiek.github.io/Loorek-Twitch-Kick-Points-Drops/)** &nbsp;·&nbsp; [⬇ Loorek.exe](https://github.com/Yasaiek/Loorek-Twitch-Kick-Points-Drops/releases/latest/download/Loorek.exe)
+
 <p align="center"><img src="../img/hero.png" alt="Dropomat" width="860"></p>
 
 ## Ne yapar

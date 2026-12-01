@@ -1,6 +1,7 @@
 // Українська, Türkçe, 简体中文, 日本語
 Object.assign(LOCALES, {
 uk: {
+  eolT: 'Dropomat більше не підтримується', eolD: 'Виправлень більше не буде. Його наступник – Loorek: програма для ПК, яка у фоні збирає дропи Twitch і бали каналу на Twitch і Kick без браузера.', eolGo: 'Завантажити Loorek',
   stWatching: 'Дивиться', stPending: 'У черзі', stDone: 'Готово', stClaim: 'Забрати', stNodrops: 'Немає дропів', stNostreams: 'Немає стримів', stStuck: 'Не росте', stLimit: 'Ліміт часу',
   bTrackedNew: 'Нові дропи у відстежуваній грі: {game} – додано до черги.',
   bNeedClickLog: 'Браузер блокує відтворення зі звуком – клацніть один раз у вікні Dropomat.',
@@ -66,6 +67,7 @@ uk: {
   nSearchDrops: 'Шукаю стрим із дропами…', curDrop: 'Поточний дроп'
 },
 tr: {
+  eolT: 'Dropomat artık desteklenmiyor', eolD: 'Artık düzeltme almayacak. Yerine Loorek geldi: Twitch droplarını ve Twitch ile Kick’teki kanal puanlarını tarayıcı olmadan arka planda toplayan bir masaüstü uygulaması.', eolGo: 'Loorek’i indir',
   stWatching: 'İzleniyor', stPending: 'Sırada', stDone: 'Tamamlandı', stClaim: 'Alınacak', stNodrops: 'Drop yok', stNostreams: 'Yayın yok', stStuck: 'İlerlemiyor', stLimit: 'Süre sınırı',
   bTrackedNew: 'Takip edilen oyunda yeni droplar: {game} – sıraya eklendi.',
   bNeedClickLog: 'Tarayıcı sesli oynatmayı engelliyor – Dropomat penceresine bir kez tıklayın.',
@@ -131,6 +133,7 @@ tr: {
   nSearchDrops: 'Droplu yayın aranıyor…', curDrop: 'Geçerli drop'
 },
 zh: {
+  eolT: 'Dropomat 已停止维护', eolD: '它不会再收到任何修复。它的继任者是 Loorek——一款桌面应用，无需浏览器即可在后台领取 Twitch 掉宝，并在 Twitch 和 Kick 上收集频道积分。', eolGo: '获取 Loorek',
   stWatching: '观看中', stPending: '排队中', stDone: '已完成', stClaim: '待领取', stNodrops: '无掉宝', stNostreams: '无直播', stStuck: '进度停滞', stLimit: '时间上限',
   bTrackedNew: '关注的游戏有新掉宝：{game} – 已加入队列。',
   bNeedClickLog: '浏览器阻止了有声播放 – 请在 Dropomat 窗口里点击一次。',
@@ -196,6 +199,7 @@ zh: {
   nSearchDrops: '正在寻找有掉宝的直播…', curDrop: '当前掉宝'
 },
 ja: {
+  eolT: 'Dropomat のサポートは終了しました', eolD: '今後、修正は行われません。後継は Loorek です。ブラウザなしで、Twitch のドロップと Twitch・Kick のチャンネルポイントをバックグラウンドで集めるデスクトップアプリです。', eolGo: 'Loorek を入手',
   stWatching: '視聴中', stPending: '待機中', stDone: '完了', stClaim: '受け取り待ち', stNodrops: 'ドロップなし', stNostreams: '配信なし', stStuck: '進捗停止', stLimit: '時間上限',
   bTrackedNew: '追跡中のゲームに新しいドロップ：{game} – キューに追加しました。',
   bNeedClickLog: 'ブラウザーが音声付き再生をブロックしています – Dropomat のウィンドウを一度クリックしてください。',

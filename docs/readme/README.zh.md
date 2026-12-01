@@ -5,8 +5,12 @@
 <p align="center">
   <a href="https://github.com/Yasaiek/Dropomat-Auto-Twitch-Drops/releases/latest/download/dropomat.zip"><b>⬇ 下载 (ZIP)</b></a> &nbsp;·&nbsp;
   <a href="https://yasaiek.github.io/Dropomat-Auto-Twitch-Drops/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
-  <a href="../../../../issues/new/choose">报告问题</a> &nbsp;·&nbsp; 版本 1.2.6
+  <a href="../../../../issues/new/choose">报告问题</a> &nbsp;·&nbsp; 版本 1.3.0
 </p>
+> [!WARNING]
+> <img src="../img/loorek.png" width="40" align="left" alt="Loorek"> **Dropomat 已停止维护.** 它不会再收到任何修复。它的继任者是 Loorek——一款桌面应用，无需浏览器即可在后台领取 Twitch 掉宝，并在 Twitch 和 Kick 上收集频道积分。<br>
+> **[→ 获取 Loorek](https://yasaiek.github.io/Loorek-Twitch-Kick-Points-Drops/)** &nbsp;·&nbsp; [⬇ Loorek.exe](https://github.com/Yasaiek/Loorek-Twitch-Kick-Points-Drops/releases/latest/download/Loorek.exe)
+
 <p align="center"><img src="../img/hero.png" alt="Dropomat" width="860"></p>
 
 ## 它能做什么

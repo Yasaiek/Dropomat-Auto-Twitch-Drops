@@ -172,6 +172,22 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 44px; color: var(--s
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Dropomat is retired – the notice pointing to Loorek */
+.eol { padding: 28px 0 0; }
+.eol .box { position: relative; overflow: hidden; display: flex; align-items: center; gap: 22px; padding: 22px 26px; border-radius: 22px; border: 1px solid rgba(145,110,255,.42); background: linear-gradient(120deg, rgba(145,70,255,.2), rgba(83,252,24,.07) 70%), var(--card); box-shadow: 0 20px 60px rgba(100,60,255,.18); }
+.eol .box::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.08) 50%, transparent 65%); transform: translateX(-120%); animation: eolShine 6s ease-in-out infinite; pointer-events: none; }
+@keyframes eolShine { 0%, 70% { transform: translateX(-120%); } 90%, 100% { transform: translateX(120%); } }
+.eol img { width: 72px; height: 72px; border-radius: 18px; flex: 0 0 auto; box-shadow: 0 10px 26px rgba(0,0,0,.45); animation: eolBob 4s ease-in-out infinite; }
+@keyframes eolBob { 50% { transform: translateY(-4px) rotate(-3deg); } }
+.eol .tx { flex: 1; min-width: 0; }
+.eol .tx b { display: block; font-size: 20px; margin-bottom: 4px; }
+.eol .tx b::before { content: "⚠ "; color: var(--warn); }
+.eol .tx span { color: var(--sub); line-height: 1.55; }
+.eol .acts { display: flex; flex-direction: column; gap: 8px; flex: 0 0 auto; }
+.eol .acts .btn.primary { background: linear-gradient(135deg, #9146ff, #6c3bff); color: #fff; border-color: transparent; }
+@media (max-width: 760px) { .eol .box { flex-direction: column; text-align: center; } .eol .acts { width: 100%; } }
+.eol + .hero { padding-top: 40px; }
 </style>
 </head>
 <body>
@@ -188,6 +204,15 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 44px; color: var(--s
     <div class="lang-menu" id="langMenu" role="listbox" hidden></div>
   </div>
 </div></nav>
+
+<section class="eol" id="loorek"><div class="wrap"><div class="box">
+  <img src="img/loorek.png" alt="Loorek">
+  <div class="tx"><b data-t="eolT"></b><span data-t="eolD"></span></div>
+  <div class="acts">
+    <a class="btn primary" href="https://yasaiek.github.io/Loorek-Twitch-Kick-Points-Drops/"><span data-t="eolGo"></span> →</a>
+    <a class="btn" href="https://github.com/Yasaiek/Loorek-Twitch-Kick-Points-Drops/releases/latest/download/Loorek.exe">⬇ Loorek.exe</a>
+  </div>
+</div></div></section>
 
 <header class="hero" id="top"><div class="wrap">
   <div>
