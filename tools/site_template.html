@@ -464,5 +464,14 @@ document.querySelectorAll('.reveal').forEach((n) => io.observe(n));
 apply();
 runDemo();
 </script>
+<script>
+// Christmas, 1 December - 6 January (or ?xmas=1): snow, fairy lights and Santa behind the pointer
+(() => {
+  const d = new Date(), m = d.getMonth();
+  if (m !== 11 && !(m === 0 && d.getDate() <= 6) && !/[?&]xmas=1/.test(location.search)) return;
+  window.FX_SEL = ".card, .step, .shot";
+  for (const f of ["fx.js", "santa.js"]) { const s = document.createElement("script"); s.src = f; s.async = false; s.dataset.icon = "icon.png"; document.body.append(s); }
+})();
+</script>
 </body>
 </html>
